@@ -13,7 +13,10 @@
 ```
 component {
 
-  public struct function(
+  /**
+  * A function hint on private functions
+  */
+  public struct function $foobar(
     required string foo,
     required string bar,  
     numeric number = 1
