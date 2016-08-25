@@ -1,1 +1,1 @@
-Welcome to the cfwheels wiki!
+* No indentation needed after `<cfscript>` tag.
