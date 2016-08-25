@@ -8,6 +8,7 @@
 * Blank line before comment when it's not at the start of a block.
 * Default arguments should have spaces, e.g.: `string action = ""`
 * Functions with more than 2 arguments should be on separate lines
+* Inbuilt CFML functions should be `CapsCamelCase()`
 
 **Proposed Code Example**
 ```
