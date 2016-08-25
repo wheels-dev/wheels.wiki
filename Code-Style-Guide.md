@@ -1,3 +1,4 @@
+**Current rules:**
 * Avoid lines longer than 120 characters when possible.
 * Put opening curly brace on same line as function, e.g: `public void function x() {`
 
