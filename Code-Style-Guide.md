@@ -2,14 +2,14 @@
 * Avoid lines longer than 120 characters when possible.
 * Put opening curly brace on same line as function, e.g: `public void function x() {`
 * `local` scope replaces `loc`
+* Inbuilt CFML functions should be `CapsCamelCase()`
+* Use Tabs, not spaces for indentation
 
 **New suggestions for discussion:**
 * No indentation needed after `<cfscript>` tag.
 * Blank line before comment when it's not at the start of a block.
 * Default arguments should have spaces, e.g.: `string action = ""`
 * Functions with more than 2 arguments should be on separate lines
-* Inbuilt CFML functions should be `CapsCamelCase()`
-* Use Tabs, not spaces for indentation
 * Arguments with type `any` should still declare it even though it's the default if left out
 
 **Proposed Code Example**
