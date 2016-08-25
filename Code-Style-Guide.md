@@ -10,6 +10,7 @@
 * Functions with more than 2 arguments should be on separate lines
 * Inbuilt CFML functions should be `CapsCamelCase()`
 * Use Tabs, not spaces for indentation
+* Arguments with type `any` should still declare it even though it's the default if left out
 
 **Proposed Code Example**
 ```
