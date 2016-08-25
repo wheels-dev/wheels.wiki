@@ -4,6 +4,7 @@
 * `local` scope replaces `loc`
 * Inbuilt CFML functions should be `CapsCamelCase()`
 * Use Tabs, not spaces for indentation
+* Use newline at end of file (Sublime: `ensure_newline_at_eof_on_save": true`).
 
 **New suggestions for discussion:**
 * No indentation needed after `<cfscript>` tag.
