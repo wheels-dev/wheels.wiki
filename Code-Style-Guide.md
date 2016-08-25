@@ -1,10 +1,11 @@
 **Current rules:**
 * Avoid lines longer than 120 characters when possible.
-* Put opening curly brace on same line as function, e.g: `public void function x() {`
-* `local` scope replaces `loc`
-* Inbuilt CFML functions should be `CapsCamelCase()`
-* Use Tabs, not spaces for indentation
-* Use newline at end of file (Sublime: `ensure_newline_at_eof_on_save": true`).
+* Put opening curly brace on same line as function, e.g: `public void function x() {`.
+* `local` scope replaces `loc`.
+* Built-in CFML functions should be `CapsCamelCase()`.
+* Use tabs, not spaces for indentation.
+* Add newline at end of file (Sublime: `ensure_newline_at_eof_on_save": true`).
+* Trim trailing white space  (Sublime: `"trim_trailing_white_space_on_save": true`).
 
 **New suggestions for discussion:**
 * No indentation needed after `<cfscript>` tag.
