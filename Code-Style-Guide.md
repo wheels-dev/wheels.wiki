@@ -2,7 +2,7 @@
 * Avoid lines longer than 120 characters when possible.
 * Put opening curly brace on same line as function, e.g. `public void function x() {`.
 * Put else / else if on same line as curly braces, e.g. `} else {`.
-* `local` scope replaces `loc`.
+* `local` scope replaces `var loc = {}`.
 * Built-in CFML functions should be `CapsCamelCase()`.
 * Use tabs, not spaces for indentation.
 * Add newline at end of file (Sublime: `ensure_newline_at_eof_on_save": true`).
