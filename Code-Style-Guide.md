@@ -7,7 +7,7 @@
 * Use tabs, not spaces for indentation.
 * Add newline at end of file (Sublime: `ensure_newline_at_eof_on_save": true`).
 * Trim trailing white space  (Sublime: `"trim_trailing_white_space_on_save": true`).
-* Internal Wheels functions should be public but start with $, e.g. `public struct function $foobar`
+* Internal functions should be public but start with $, e.g. `public struct function $foobar`
 
 **New suggestions for discussion:**
 * No indentation needed after `<cfscript>` tag.
