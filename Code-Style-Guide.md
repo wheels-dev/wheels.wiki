@@ -1,17 +1,18 @@
 **Current rules:**
 * Avoid lines longer than 120 characters when possible.
-* Put opening curly brace on same line as function, e.g: `public void function x() {`.
-* Put else / else if on same line as curly braces, e.g: `} else {`.
+* Put opening curly brace on same line as function, e.g. `public void function x() {`.
+* Put else / else if on same line as curly braces, e.g. `} else {`.
 * `local` scope replaces `loc`.
 * Built-in CFML functions should be `CapsCamelCase()`.
 * Use tabs, not spaces for indentation.
 * Add newline at end of file (Sublime: `ensure_newline_at_eof_on_save": true`).
 * Trim trailing white space  (Sublime: `"trim_trailing_white_space_on_save": true`).
+* Internal Wheels functions should be public but start with $, e.g. `public struct function $foobar`
 
 **New suggestions for discussion:**
 * No indentation needed after `<cfscript>` tag.
 * Blank line before comment when it's not at the start of a block.
-* Default arguments should have spaces, e.g.: `string action = ""`
+* Default arguments should have spaces, e.g. `string action = ""`
 * Functions with more than 2 arguments should be on separate lines
 * Arguments with type `any` should still declare it even though it's the default if left out
 
