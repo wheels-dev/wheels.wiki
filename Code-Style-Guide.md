@@ -11,7 +11,7 @@
 * Internal functions should be public but start with $, e.g. `public struct function $foobar`
 * No indentation needed after `<cfscript>` tag.
 * For clarity, always have a blank line before a comment and after the block of code the comment refers to (this is the only place where we use blank lines).
-* Variable assignments should have spaces, e.g. `string action = ""`
+* Variable assignments should have spaces (e.g. `something = x`) but not function arguments.
 * Arguments with type `any` should still declare it even though it's the default if left out.
 * Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead (what we allow to wrap are function arguments and struct key / values).
 
