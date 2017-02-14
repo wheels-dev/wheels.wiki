@@ -17,4 +17,5 @@
 
 **Proposed Code Example**
 
-See the URLFor function (https://github.com/cfwheels/cfwheels/blob/master/wheels/global/public.cfm#L187) for a good example.
+See the URLFor function for a good example:
+https://github.com/cfwheels/cfwheels/blob/master/wheels/global/public.cfm#L187
