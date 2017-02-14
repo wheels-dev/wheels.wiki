@@ -1,6 +1,6 @@
 **Current rules:**
 * Always use curly braces on if / else statements even if they are just one-liners.
-* Avoid lines longer than 120 characters when feasible.
+* Avoid lines longer than 120 characters when feasible (one common exception are text strings).
 * Put opening curly brace on same line as function, e.g. `public void function x() {`.
 * Put else / else if on same line as curly braces, e.g. `} else {`.
 * `local` scope replaces the old `var loc = {}` usage.
