@@ -16,20 +16,5 @@
 * Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead (what we allow to wrap are function arguments and struct key / values).
 
 **Proposed Code Example**
-```
-component {
 
-  /**
-  * A function hint on private functions
-  */
-  public struct function $foobar(
-    required string foo,
-    required string bar,  
-    numeric number = 1
-  ) {
-    local.rv = Duplicate(arguments);
-    return local.rv;
-  }
-
-}
-```
+See the URLFor function (https://github.com/cfwheels/cfwheels/blob/master/wheels/global/public.cfm#L187) for a good example.
