@@ -1,6 +1,6 @@
 **Current rules:**
-* Always use curly braces on if / else statements even if they are just one liners.
-* Avoid lines longer than 120 characters when possible.
+* Always use curly braces on if / else statements even if they are just one-liners.
+* Avoid lines longer than 120 characters when feasible.
 * Put opening curly brace on same line as function, e.g. `public void function x() {`.
 * Put else / else if on same line as curly braces, e.g. `} else {`.
 * `local` scope replaces the old `var loc = {}` usage.
@@ -10,10 +10,10 @@
 * Trim trailing white space  (Sublime: `"trim_trailing_white_space_on_save": true`).
 * Internal functions should be public but start with $, e.g. `public struct function $foobar`
 * No indentation needed after `<cfscript>` tag.
-* For clarity, always have a blank line before a comment and after the block of code the comment refers to.
+* For clarity, always have a blank line before a comment and after the block of code the comment refers to (this is the only place where we use blank lines).
 * Variable assignments should have spaces, e.g. `string action = ""`
 * Arguments with type `any` should still declare it even though it's the default if left out.
-* Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead.
+* Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead (what we allow to wrap are function arguments and struct key / values).
 
 **Proposed Code Example**
 ```
