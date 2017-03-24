@@ -18,4 +18,4 @@
 **Proposed Code Example**
 
 See the URLFor function for a good example:
-https://github.com/cfwheels/cfwheels/blob/master/wheels/global/public.cfm#L187
+https://github.com/cfwheels/cfwheels/blob/master/wheels/global/misc.cfm#L294
