@@ -15,6 +15,22 @@
 * Arguments with type `any` should still declare it even though it's the default if left out.
 * Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead (what we allow to wrap are function arguments and struct key / values).
 
+**Internal Documentation**
+
+Use JavaDoc style syntax. Public API functions should have a section + category and have descriptions of all parameters.
+
+```
+/**
+* I am the function hint. Backticks replaced with code; tags below get replaced.
+* Tags must appear before Params
+*
+* [section: Doc Section]
+* [category: Doc Category] (optional)
+*
+* @paramName Hint for Param. Backticks replaced with code; [doc: AFunctionName] replaced with link
+*/
+```
+
 **Proposed Code Example**
 
 See the URLFor function for a good example:
