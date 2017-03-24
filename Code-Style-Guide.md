@@ -27,7 +27,7 @@ Use JavaDoc style syntax. Public API functions should have a section + category 
  * [section: Doc Section]
  * [category: Doc Category] (optional)
  *
- * @argumentName Hint for Param. Backticks replaced with code; [doc: aFunctionName] replaced with link
+ * @argumentName Hint for argument. Backticks replaced with code; [doc: aFunctionName] replaced with link
  */
 ```
 
