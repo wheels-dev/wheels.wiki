@@ -21,14 +21,14 @@ Use JavaDoc style syntax. Public API functions should have a section + category 
 
 ```
 /**
-* I am the function hint. Backticks replaced with code; tags below get replaced.
-* Tags must appear before arguments.
-*
-* [section: Doc Section]
-* [category: Doc Category] (optional)
-*
-* @argumentName Hint for Param. Backticks replaced with code; [doc: aFunctionName] replaced with link
-*/
+ * I am the function hint. Backticks replaced with code; tags below get replaced.
+ * Tags must appear before arguments.
+ *
+ * [section: Doc Section]
+ * [category: Doc Category] (optional)
+ *
+ * @argumentName Hint for Param. Backticks replaced with code; [doc: aFunctionName] replaced with link
+ */
 ```
 
 **Proposed Code Example**
