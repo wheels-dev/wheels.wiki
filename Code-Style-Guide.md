@@ -10,10 +10,39 @@
 * Trim trailing white space  (Sublime: `"trim_trailing_white_space_on_save": true`).
 * Internal functions should be public but start with $, e.g. `public struct function $foobar`
 * No indentation needed after `<cfscript>` tag.
-* For clarity, always have a blank line before a comment and after the block of code the comment refers to (this is the only place where we use blank lines).
 * Variable assignments should have spaces (e.g. `something = x`) but not function arguments.
 * Arguments with type `any` should still declare it even though it's the default if left out.
 * Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead (what we allow to wrap are function arguments and struct key / values).
+* For clarity, always include a blank line before a comment. (This is the only place where we use blank lines.)
+  The only exception to this rule is when the comment is the first part of an opening block (e.g., first line
+  inside of an `if`/`else if`/`else`, loop, or `function` block).
+  
+  ```javascript
+  function doSomething(required string greeting) {
+    // No blank line needed before this comment because it is the first line of the function.
+    local.x = "hello";
+
+    // Need a blank line before this comment.
+    local.y = "goodbye";
+
+    // Comment about the if. Blank line needed because this is a new block of code.
+    if (arguments.greeting == local.x) {
+        // No blank line needed before this comment because this is the beginning of the `if` content.
+        sayHello();
+
+        // Blank line needed before this comment.
+        return true;
+    // Comment about the else.
+    } else {
+        // No newline needed here.
+        sayGoodbye();
+
+        // Blank line needed before this comment.
+        return false;
+    }
+  }
+  ```
+
 
 **Internal Documentation**
 
