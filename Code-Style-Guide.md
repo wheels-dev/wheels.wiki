@@ -12,7 +12,29 @@
 * No indentation needed after `<cfscript>` tag.
 * Variable assignments should have spaces (e.g. `something = x`) but not function arguments.
 * Arguments with type `any` should still declare it even though it's the default if left out.
-* Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that can be used in the if statement instead (what we allow to wrap are function arguments and struct key / values).
+* Do not wrap if / else statements to multiple lines, instead shorten it by assigning variables above it that
+  can be used in the if statement instead (what we allow to wrap are function arguments and struct key /
+  values).
+
+  ```javascript
+  // Bad:
+  if (StructKeyExists(this, "foo") && IsBoolean(this.foo) && this.foo && StructKeyExists(this, "bar") && IsBoolean(this.bar) && this.bar) {
+      // ...
+  }
+
+  // Good:
+  local.doTheThing =
+      StructKeyExists(this, "foo") &&
+      IsBoolean(this.foo) &&
+      this.foo &&
+      StructKeyExists(this, "bar") &&
+      IsBoolean(this.bar) &&
+      this.bar;
+
+  if (local.doTheThing) {
+      // ...
+  }
+  ```
 * For clarity, always include a blank line before a comment. (This is the only place where we use blank lines.)
   The only exception to this rule is when the comment is the first part of an opening block (e.g., first line
   inside of an `if`/`else if`/`else`, loop, or `function` block).
@@ -34,7 +56,7 @@
         return true;
     // Comment about the else.
     } else {
-        // No newline needed here.
+        // No blank line needed here because it is the beginning of the `else` content.
         sayGoodbye();
 
         // Blank line needed before this comment.
