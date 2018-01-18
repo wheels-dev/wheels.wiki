@@ -85,4 +85,4 @@ Use JavaDoc style syntax. Public API functions should have a section + category 
 **Proposed Code Example**
 
 See the `URLFor` function for a good example:
-https://github.com/cfwheels/cfwheels/blob/master/wheels/global/misc.cfm#L294
+https://github.com/cfwheels/cfwheels/blob/master/wheels/global/misc.cfm#L575
